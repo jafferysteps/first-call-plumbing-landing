@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Call Plumbing NYC | Local Emergency Plumbing & Drain Cleaning</title>
+    <meta name="description" content="First Call Plumbing NYC is your local specialist for emergency plumbing repairs, blocked drain snaking, leak detection, and water heaters. Call Joe at (929) 781-2566.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="customer-view">
+
+    <!-- Pitch Mode Toggle Bar -->
+    <div id="pitch-banner" class="pitch-banner">
+        <div class="pitch-container">
+            <span class="pitch-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Pitch Mode</span>
+            <p class="pitch-text">Previewing custom landing page for <strong>First Call Plumbing NYC</strong>.</p>
+            <button id="toggle-pitch-btn" class="pitch-toggle-btn">
+                <i class="fa-solid fa-eye"></i> Switch to Customer View
+            </button>
+        </div>
+    </div>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-announcement-bar">
+        <div class="container top-bar-flex">
+            <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Servicing NYC & Suffolk County (Long Island)</span>
+            <div class="header-phone">
+                <span>Ask for Joe:</span>
+                <a href="tel:9297812566" class="phone-link"><i class="fa-solid fa-phone-volume"></i> (929) 781-2566</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo-area">
+                <a href="#hero" class="logo-text-link">
+                    <div class="logo-text">
+                        <span class="logo-text-primary">FIRST CALL PLUMBING</span>
+                        <span class="logo-text-secondary">NYC SERVICES</span>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <nav class="desktop-nav">
+                <!-- Dropdown 1: Plumbing & Drains -->
+                <div class="nav-dropdown">
+                    <a href="#services" class="dropdown-trigger">Plumbing & Drains <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#services"><i class="fa-solid fa-droplet"></i> Emergency Plumbing</a>
+                        <a href="#services"><i class="fa-solid fa-soap"></i> Blocked Drain Snaking</a>
+                        <a href="#services"><i class="fa-solid fa-magnifying-glass"></i> Leak Diagnostics</a>
+                    </div>
+                </div>
+                
+                <!-- Dropdown 2: Appliances & Safety -->
+                <div class="nav-dropdown">
+                    <a href="#services" class="dropdown-trigger">Water Heaters & Maintenance <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#services"><i class="fa-solid fa-temperature-arrow-up"></i> Heater Installs</a>
+                        <a href="#services"><i class="fa-solid fa-screwdriver-wrench"></i> Pipe Maintenance</a>
+                    </div>
+                </div>
+
+                <a href="#guarantees">Guarantees</a>
+                <a href="#calculator">Instant Estimate</a>
+                <a href="#faq">FAQ</a>
+                <a href="#about">Why Us</a>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#booking-form-anchor" class="btn btn-secondary">Request Call</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+            <div class="hero-info">
+                <span class="hero-pretitle">Reliable Local NYC Plumber</span>
+                <h1>Suffolk County & NYC Emergency Plumbing Specialist</h1>
+                <p class="hero-text-body">Get fast local response for blocked drain clearing, water heater element diagnostics, slab leaks, and commercial pipe repairs. Family-oriented service from Joe and the First Call team.</p>
+                
+                <div class="hero-checklists">
+                    <div class="chk-item"><i class="fa-solid fa-circle-check"></i> Licensed & Fully Insured in NYC</div>
+                    <div class="chk-item"><i class="fa-solid fa-circle-check"></i> Direct Support from Joe: (929) 781-2566</div>
+                    <div class="chk-item"><i class="fa-solid fa-circle-check"></i> Upfront Pricing & No Hidden Charges</div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="tel:9297812566" class="btn btn-primary btn-lg"><i class="fa-solid fa-phone"></i> Call (929) 781-2566</a>
+                    <a href="#calculator" class="btn btn-outline btn-lg">Estimate Service Cost <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Hero Form Block -->
+            <div class="hero-form-wrapper" id="booking-form-anchor">
+                <h3>Request Priority Booking</h3>
+                <p>Submit your service issue below to queue priority dispatch with Joe.</p>
+                <form id="hero-schedule-form" action="https://formsubmit.co/cyed.jaffery@gmail.com" method="POST">
+                    <input type="hidden" name="_next" value="https://jafferysteps.github.io/first-call-plumbing-landing/">
+                    <input type="hidden" name="_subject" value="New First Call Plumbing NYC Lead (Hero Form)">
+                    <div class="form-group">
+                        <label for="form-name">Full Name *</label>
+                        <input type="text" id="form-name" name="Client Name" required class="form-control" placeholder="John Doe">
+                    </div>
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="form-phone">Phone *</label>
+                            <input type="tel" id="form-phone" name="Client Phone" required class="form-control" placeholder="(929) 781-2566">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-zip">Zip Code *</label>
+                            <input type="text" id="form-zip" name="Client Zip Code" required class="form-control" placeholder="11967">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-service">Required Work *</label>
+                        <select id="form-service" name="Service Requested" required class="form-control">
+                            <option value="">-- Select Work Category --</option>
+                            <option value="plumbing">Emergency Plumbing Repairs</option>
+                            <option value="drain">Sewer & Drain Clearing</option>
+                            <option value="waterheater">Water Heater Maintenance</option>
+                            <option value="leak">Leak Inspection & Diagnostics</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-secondary btn-block">Book Priority Dispatch</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantees Section -->
+    <section class="guarantees-section" id="guarantees">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">Our Guarantees</span>
+                <h2>Premium Protections & Upfront Rates</h2>
+                <p class="section-desc">We back all of our residential maintenance and plumbing installations with master warranty protections.</p>
+            </div>
+
+            <div class="guarantees-grid">
+                <!-- Card 1 -->
+                <div class="guarantee-card">
+                    <div class="guarantee-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>100% Satisfaction</h3>
+                    <p>If our plumbing repairs do not meet your expectations, we will return to fix it at no additional cost to you.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="guarantee-card card-highlight">
+                    <div class="guarantee-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>1-Year Warranty</h3>
+                    <p>All plumbing riser updates, drain cleanings, and water heater component replacements carry our 1-year workmanship warranty.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="guarantee-card">
+                    <div class="guarantee-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                    <h3>Clear Upfront Pricing</h3>
+                    <p>We supply a detailed inspect-diagnostics layout and fixed-price quote before any repair work commences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-Step Service Process Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">How We Work</span>
+                <h2>Our 3-Step Service Process</h2>
+                <p class="section-desc">Scheduling plumbing diagnostics and repairs with Joe is simple and transparent.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-icon-circle"><i class="fa-solid fa-calendar-check"></i></div>
+                    <h3>1. Book Inspection</h3>
+                    <p>Submit your service ticket online or contact Joe directly for rapid emergency scheduling.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-icon-circle"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>2. Professional Analysis</h3>
+                    <p>A licensed plumber arrives equipped with structural detection gear to inspect the pipeline layout.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-icon-circle"><i class="fa-solid fa-house-chimney-user"></i></div>
+                    <h3>3. Reliable Clean Fix</h3>
+                    <p>We execute the repair cleanly, clean up the workspace, and provide you with a written receipt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services Grid -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">Core Expertise</span>
+                <h2>Licensed Plumbing & Drain Services</h2>
+                <p class="section-desc">First Call Plumbing NYC is available for residential troubleshooting, code compliance, and upgrades.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-card-header">
+                        <div class="service-icon-circle"><i class="fa-solid fa-wrench"></i></div>
+                        <h3>Emergency Plumbing</h3>
+                    </div>
+                    <p>Pipeline leak diagnostics, replacement of burst valves, tap configurations, and plumbing riser repairs.</p>
+                    <ul class="srv-points">
+                        <li><i class="fa-solid fa-check"></i> Burst Pipe Repairs</li>
+                        <li><i class="fa-solid fa-check"></i> Valve Replacements</li>
+                        <li><i class="fa-solid fa-check"></i> Emergency Leak Detection</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-card-header">
+                        <div class="service-icon-circle"><i class="fa-solid fa-soap"></i></div>
+                        <h3>Drain & Sewer Clearing</h3>
+                    </div>
+                    <p>High-powered main sewer line snaking, root clearing, grease trap cleanouts, and pipeline block diagnostics.</p>
+                    <ul class="srv-points">
+                        <li><i class="fa-solid fa-check"></i> Sewer Main Snaking</li>
+                        <li><i class="fa-solid fa-check"></i> Clogged Sink Clearing</li>
+                        <li><i class="fa-solid fa-check"></i> Camera Line Checks</li>
+                    </ul>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-card-header">
+                        <div class="service-icon-circle"><i class="fa-solid fa-temperature-arrow-up"></i></div>
+                        <h3>Water Heaters</h3>
+                    </div>
+                    <p>Diagnostics for electric or gas water heaters, burner repairs, thermostat replacements, and new system installations.</p>
+                    <ul class="srv-points">
+                        <li><i class="fa-solid fa-check"></i> Thermostat Testing</li>
+                        <li><i class="fa-solid fa-check"></i> Element Replacements</li>
+                        <li><i class="fa-solid fa-check"></i> New Unit Installations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estimate Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">Pricing Guide</span>
+                <h2>Get a Plumbing & Drain Estimate</h2>
+                <p class="section-desc">Select the required diagnostics and services to calculate your baseline cost range.</p>
+            </div>
+
+            <div class="calculator-card">
+                <div class="calc-grid">
+                    <div class="calc-options">
+                        <h3>1. Select Services</h3>
+                        
+                        <div class="calc-block">
+                            <label class="calc-dropdown-label" for="calc-drain"><i class="fa-solid fa-soap"></i> Sewer & Drain Services</label>
+                            <select id="calc-drain" name="Sewer Estimate Selection" class="form-control calc-select-field">
+                                <option value="0" data-name="No Sewer Service Selected">-- Select Drain Service --</option>
+                                <option value="220" data-name="Main Sewer Line Snaking">Sewer Line Snaking ($220)</option>
+                                <option value="150" data-name="Kitchen Drain Snaking">Kitchen Drain Clearing ($150)</option>
+                            </select>
+                        </div>
+
+                        <div class="calc-block">
+                            <label class="calc-dropdown-label" for="calc-plumbing"><i class="fa-solid fa-magnifying-glass"></i> Leak Diagnostics & Repairs</label>
+                            <select id="calc-plumbing" name="Plumbing Estimate Selection" class="form-control calc-select-field">
+                                <option value="0" data-name="No Plumbing Service Selected">-- Select Service --</option>
+                                <option value="180" data-name="Emergency Leak Diagnostics">Plumbing Leak Diagnostics ($180)</option>
+                                <option value="350" data-name="Water Heater Thermostat Diagnostics">Water Heater Diagnostics ($350)</option>
+                            </select>
+                        </div>
+
+                        <!-- Guide and Trust Seals -->
+                        <div class="calc-guide-box">
+                            <h4><i class="fa-solid fa-circle-info"></i> How it works:</h4>
+                            <ol class="calc-steps">
+                                <li>Select the required diagnostics or clearing categories above.</li>
+                                <li>Review the dynamically updated baseline total in the right panel.</li>
+                                <li>Fill out your contact details to submit your priority booking request.</li>
+                            </ol>
+                            <div class="calc-badges">
+                                <div class="badge-item"><i class="fa-solid fa-lock"></i> Fixed Diagnostic Fees</div>
+                                <div class="badge-item"><i class="fa-solid fa-bolt"></i> Local Licensed Plumbers</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calc-summary">
+                        <div class="summary-box">
+                            <h4>Estimated Baseline</h4>
+                            <div class="price-val">$<span id="calc-total">0</span></div>
+                            <p class="summary-disclaimer">*NYC permit charges, custom replacement parts, or structural pipeline excavations determined on-site.</p>
+                            
+                            <h5>Selected Items:</h5>
+                            <ul id="calc-selected-list" class="summary-list">
+                                <li class="empty-msg">No services selected</li>
+                            </ul>
+                            
+                            <hr class="calc-hr">
+                            
+                            <div class="calc-lead-form">
+                                <h5>Submit Estimate Request</h5>
+                                <form id="calc-booking-form" action="https://formsubmit.co/cyed.jaffery@gmail.com" method="POST">
+                                    <input type="hidden" name="_next" value="https://jafferysteps.github.io/first-call-plumbing-landing/">
+                                    <input type="hidden" name="_subject" value="New First Call Plumbing NYC Lead (Calculator Form)">
+                                    <input type="hidden" name="Selected Services" id="calc-selected-hidden" value="None">
+                                    <div class="form-group">
+                                        <input type="text" id="calc-name" name="Lead Name" placeholder="Your Name" required class="form-control calc-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="tel" id="calc-phone" name="Lead Phone" placeholder="Phone Number" required class="form-control calc-input">
+                                    </div>
+                                    <button type="submit" class="btn btn-prominent btn-block">Lock Estimate & Book</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="why-us-section">
+        <div class="container why-us-grid">
+            <div class="why-us-info">
+                <span class="section-subtitle">Local Plumbing Authority</span>
+                <h2>Reliable Master Plumbers serving NYC & Suffolk County</h2>
+                <p>At First Call Plumbing NYC, we focus on delivering fully code-compliant plumbing overhauls, high-quality backflow protection checks, and sewer lines cleanouts. We make sure all local NYC regulations are followed perfectly.</p>
+                
+                <div class="trust-pill-list">
+                    <div class="trust-pill-new">
+                        <h4><i class="fa-solid fa-user-shield"></i> Code Certified & Insured</h4>
+                        <p>Fully background-checked technicians ensuring safe installs and local code compliance.</p>
+                    </div>
+                    <div class="trust-pill-new">
+                        <h4><i class="fa-solid fa-thumbs-up"></i> NYC Area Reputation</h4>
+                        <p>Direct communication, transparent building code updates, and clean work sites.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="why-us-graphics">
+                <div class="stat-container">
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-lbl">Satisfaction Guaranteed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">24/7</span>
+                        <span class="stat-lbl">Emergency Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workmanship Section -->
+    <section class="media-cta-section">
+        <div class="container media-grid">
+            <div class="media-image-box">
+                <img src="assets/tech_repair.png" alt="Joe adjusting master pipe valve" class="realistic-img">
+            </div>
+            <div class="media-content-box">
+                <span class="section-subtitle">Expert Craftsmanship</span>
+                <h2>Done Right, Safely, and to Building Code</h2>
+                <p>Do not compromise when dealing with NYC building department inspections or master plumbing risers. First Call Plumbing brings professional-grade pipeline diagnostic gear, fully stocked service vehicles, and licensed inspectors. We respect your structure and provide written guarantees on all systems.</p>
+                <div class="bullet-list-bold">
+                    <div class="b-item"><i class="fa-solid fa-shield-halved"></i> 1-Year Structural Protection Guarantee</div>
+                    <div class="b-item"><i class="fa-solid fa-user-check"></i> Fully Licensed & Background-Checked</div>
+                    <div class="b-item"><i class="fa-solid fa-calendar-check"></i> Priority Emergency Dispatch Available</div>
+                </div>
+                <a href="#booking-form-anchor" class="btn btn-primary btn-lg">Book Plumber Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-desc">Find quick answers to common questions about plumbing codes, blocked drains, and water heaters.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">What areas of NY do you serve? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>We provide full-service plumbing and drain diagnostics throughout Suffolk County (Long Island), Shirley, Mastic, Brooklyn, Queens, and surrounding NYC metropolitan areas.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">Who will handle my plumbing dispatch? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>You can speak directly with Joe at (929) 781-2566 to discuss your layout requirements, diagnostics estimates, or schedule emergency priority dispatches.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">Do you offer residential hot water diagnostics? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes, we perform complete residential heating element testing, burner configurations, and new installation upgrades on leading gas and electric water heaters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>First Call Plumbing NYC</h3>
+                <p style="margin-bottom: 20px;">Your trusted local licensed plumbing and drain cleaning specialists serving Suffolk County and NYC.</p>
+            </div>
+            <div>
+                <h4>Contact Details</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Suffolk County & NYC service areas</p>
+                <p><i class="fa-solid fa-phone"></i> Main Line: (929) 781-2566 (Ask for Joe)</p>
+            </div>
+            <div>
+                <h4>Our Services</h4>
+                <p>Emergency Pipeline Repairs</p>
+                <p>Sewer Main Line Snaking</p>
+                <p>Thermostat & Water Heater Fixes</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 First Call Plumbing NYC. All rights reserved. NYC Licensed Plumber.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script src="index.js"></script>
+</body>
+</html>
